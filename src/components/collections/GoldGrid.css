@@ -1,0 +1,290 @@
+.gold-grid-container {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr;
+  grid-template-rows: repeat(2, 350px);
+  grid-gap: 20px;
+  width: 90%;
+  margin: 40px auto;
+}
+
+/* BIG LEFT IMAGE */
+.big-card {
+  grid-row: span 2;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.big-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* SMALL IMAGES */
+.small-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.small-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT OVERLAY */
+.gold-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.7);
+}
+
+.gold-text h2, 
+.gold-text h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.gold-text p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.gold-text h2,
+.gold-text h3,
+.gold-text p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .gold-grid-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .big-card {
+    grid-row: span 1;
+    height: 380px;
+  }
+
+  .small-card {
+    height: 200px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Main section styling */
+.jewelry-page-section {
+    padding: 60px 40px;
+    /* background: linear-gradient(135deg, #e8edf3, #ffffff); */
+    background-color: rgb(0,39,149);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Collection section header */
+.collection-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.collection-header h2 {
+    font-size: clamp(22px, 3.5vw, 32px);
+    color: #fff;
+    margin-bottom: 5px;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.collection-header p {
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.9);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Silver Grid */
+.silver-grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* Earring Grid */
+.earring-grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 80px;
+}
+
+/* Card Styling */
+.silver-item,
+.earring-item {
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #fff;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.1);
+}
+
+.silver-item:hover,
+.earring-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 12px 28px rgba(0,0,0,0.18);
+}
+
+/* Image Styling */
+.silver-item img,
+.earring-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay container (if needed for future text overlays) */
+.image-overlay-content,
+.earring-text-overlay {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Earring section header spacing */
+.earring-header {
+    margin-top: 70px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .earring-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .silver-grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .earring-grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-header h2 {
+        font-size: 26px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* ----------- FIRST GRID (4 SIDE BY SIDE) ----------- */
+.category-grid {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* ----------- SECOND GRID (2 SIDE BY SIDE) ----------- */
+.platinum-grid {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Card styling */
+.category-card,
+.platinum-card {
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effects */
+.category-card:hover,
+.platinum-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.15);
+}
+
+.category-card img,
+.platinum-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* Titles under first 4 images */
+.category-card h3 {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* ----------- RESPONSIVE FIXES ----------- */
+@media (max-width: 900px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row */
+    }
+    .platinum-grid {
+        grid-template-columns: 1fr; /* Stack */
+    }
+}
+
+@media (max-width: 600px) {
+    .category-grid {
+        grid-template-columns: 1fr; /* 1 per row */
+    }
+}

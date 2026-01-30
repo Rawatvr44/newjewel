@@ -1,0 +1,151 @@
+/* Importing a refined font, if possible, for the logo/headings */
+/* Example: You might want to link a font like 'Playfair Display' or 'Cormorant Garamond' */
+/* @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap'); */
+
+/* Define key colors directly */
+/* #070707 (Richer Black/Primary BG) */
+/* #C8A951 (Muted Antique Gold/Primary Gold) */
+/* #f5f5f5 (Light Text) */
+/* #e0e0e0 (Text Accent) */
+
+/* NAVBAR MAIN */
+.nav {
+  width: 100%;
+  background:rgb(65,105,225); /* Replaced var(--primary-bg) */
+  padding: 18px 0; /* Increased padding for a more substantial feel */
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  /* Replacing border-bottom with a subtle shadow for elegance */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4); 
+}
+
+#one{
+  color: rgb(2, 28, 100);
+}
+
+#two{
+  color: #d39401;
+}
+/* Flex container */
+.nav-container {
+  max-width: 1400px; /* Slightly wider max-width */
+  margin: auto;
+  padding: 0 40px; /* Increased side padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* Logo */
+.logo {
+  font-family: 'Cormorant Garamond', serif; /* Use an elegant serif font */
+  font-size: 32px; /* Larger size */
+  font-weight: 600;
+  color: #f5f5f5; /* Replaced var(--text-light) */
+  letter-spacing: 2px; /* Increased letter spacing for luxury */
+}
+
+.logo span {
+  color: #C8A951; /* Replaced var(--primary-gold) */
+  font-weight: 700;
+}
+
+/* Menu */
+.nav-links {
+  display: flex;
+  gap: 35px; /* Wider gap between links */
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #e0e0e0; /* Replaced var(--text-accent) */
+  font-size: 17px;
+  font-weight: 400; /* Lighter font weight for elegance */
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+/* Elegant Hover Effect: Subtler Glow/Border */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 50%; /* Start from the center */
+  bottom: -6px;
+  width: 0%;
+  height: 1px; /* Thinner line */
+  background: #C8A951; /* Replaced var(--primary-gold) */
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 80%; /* Only 80% width */
+  left: 10%; /* Stays centered */
+}
+
+.nav-links li a:hover {
+  color: #C8A951; /* Replaced var(--primary-gold) */
+  letter-spacing: 1px; /* Subtle spread on hover */
+}
+
+/* CTA Button - Enhanced to look like a gold accent */
+.nav-btn {
+  padding: 12px 25px; /* More padding */
+  background: #C8A951; /* Replaced var(--primary-gold) */
+  color: #070707; /* Replaced var(--primary-bg) */
+  border-radius: 4px; 
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+  /* Subtle 3D effect for a "plated" look */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); 
+}
+
+.nav-btn:hover {
+  background: #B49448; /* Slightly darker gold on hover */
+  transform: translateY(-1px); /* Subtle lift */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.nav-btn-admin {
+  background: transparent;
+  color: #C8A951;
+  border: 1px solid #C8A951;
+}
+
+.nav-btn-admin:hover {
+  background: rgba(200, 169, 81, 0.15);
+}
+
+.nav-btn-logout {
+  background: #C8A951;
+  color: #070707;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Responsive (Keeping the original logic) */
+@media (max-width: 950px) { /* Adjusted breakpoint slightly */
+  .nav-container {
+    padding: 0 20px;
+  }
+  .nav-links {
+    display: none; /* Mobile menu hidden */
+  }
+
+  .nav-btn {
+    display: none;
+  }
+}

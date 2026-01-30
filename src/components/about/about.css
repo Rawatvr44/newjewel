@@ -1,0 +1,214 @@
+/* Define key colors and font directly */
+/* Background Colors */
+/* Assuming the core dark backgrounds are #0d0d0d and #070707 */
+.about-section {
+  /* background: radial-gradient(circle at top, #070707 0%, #0d0d0d 100%); */
+  background-color: rgb(0,35,149);
+  min-height: 100vh; /* Ensures full viewport height */
+  width: 100vw; /* Ensures full viewport width */
+  padding: 120px 0; /* Increased vertical padding */
+  color: #f5f5f5; /* --text-light */
+  display: flex; 
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+}
+
+.about-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 60px; /* Increased horizontal padding */
+  text-align: center;
+}
+
+/* HEADER STYLES */
+.about-header {
+  margin-bottom: 70px;
+}
+
+.about-header h1 {
+  font-family: 'Cormorant Garamond', serif; 
+  font-size: 56px; /* Larger heading */
+  font-weight: 700;
+  color: #C8A951; /* --primary-gold */
+  letter-spacing: 3px; /* More dramatic spacing */
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(200, 169, 81, 0.3);
+}
+
+.intro-text {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 20px; /* Larger font */
+  line-height: 1.8;
+  color: #a0a0a0; /* --text-muted */
+}
+
+/* PILLARS GRID */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px; /* Increased gap */
+  text-align: left;
+  margin-bottom: 100px; /* More margin */
+}
+
+.pillar-item {
+  background: #151515; /* --tertiary-bg */
+  padding: 40px; /* More padding */
+  border: 1px solid rgba(200, 169, 81, 0.1);
+  border-radius: 8px; /* Smoother corners */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.pillar-item:hover {
+  transform: translateY(-8px); /* More dramatic lift */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6), 0 0 15px rgba(200, 169, 81, 0.2); /* Shadow with gold glow */
+}
+
+.pillar-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px; /* Larger title */
+  color: #f5f5f5; /* --text-light */
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.pillar-item p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #a0a0a0; /* --text-muted */
+}
+
+.pillar-item p strong {
+  color: #C8A951; /* --primary-gold */
+  font-weight: 700;
+}
+
+/* Gold Separator Line */
+.gold-line {
+  width: 70px; /* Longer line */
+  height: 3px; /* Thicker line */
+  background: #C8A951; /* --primary-gold */
+  margin-bottom: 25px;
+  box-shadow: 0 0 5px #C8A951; /* Subtle glow */
+}
+
+/* NEW: COMMITMENT SECTION */
+.commitment-section {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.commitment-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    color: #C8A951; /* --primary-gold */
+    margin-bottom: 40px;
+}
+
+.commitment-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.commitment-list li {
+    font-size: 18px;
+    background: #151515; /* --tertiary-bg */
+    padding: 20px 30px;
+    border-radius: 4px;
+    flex: 1;
+    max-width: 300px;
+    border-left: 3px solid #C8A951; /* --primary-gold */
+    text-align: left;
+}
+
+.commitment-list li strong {
+    display: block;
+    font-size: 22px;
+    color: #f5f5f5; /* --text-light */
+    margin-bottom: 5px;
+}
+
+/* CTA BANNER - More Dramatic */
+.about-cta-banner {
+  background: linear-gradient(90deg, #0d0d0d 0%, #C8A951 50%, #0d0d0d 100%);
+  color: #0d0d0d; /* Assuming --primary-bg is #0d0d0d */
+  padding: 50px; /* Increased padding */
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(200, 169, 81, 0.4); /* Big gold glow */
+}
+
+.about-cta-banner h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  color: #0d0d0d; /* Assuming --primary-bg is #0d0d0d */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cta-button {
+  background: #0d0d0d; /* Assuming --primary-bg is #0d0d0d */
+  color: #C8A951; /* --primary-gold */
+  text-decoration: none;
+  padding: 15px 40px; /* Larger button */
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 18px;
+  transition: background 0.3s ease, color 0.3s ease;
+  border: 1px solid #C8A951; /* --primary-gold */
+  box-shadow: 0 0 5px #C8A951; /* --primary-gold */
+}
+
+.cta-button:hover {
+  background: #333;
+  color: #C8A951; /* --primary-gold */
+  box-shadow: 0 0 15px #C8A951; /* --primary-gold */
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 1200px) {
+  .commitment-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1000px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .about-cta-banner {
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+  }
+  .about-container {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    padding: 0 20px;
+  }
+  .about-header h1 {
+    font-size: 40px;
+  }
+  .about-cta-banner h3 {
+    font-size: 28px;
+    text-align: center;
+  }
+  .commitment-list li {
+    max-width: 100%;
+  }
+}
